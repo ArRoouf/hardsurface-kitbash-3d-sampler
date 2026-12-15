@@ -1,0 +1,1 @@
+part = cyl(0.018, 0.018, segs=32) | bevel("top_rim", 0.002, segs=2) | cut(cyl(0.009, 0.012, segs=6), at=(0,0,0.006)) | add(cyl(0.010, 0.048, segs=24), at=(0,0,-0.032)) | add(thread(0.010, 0.0115, 0.0035, 6), at=(0,0,-0.054)) | mat("anodized_dark", color=(0.18,0.20,0.23), metallic=0.80, roughness=0.35)

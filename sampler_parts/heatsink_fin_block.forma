@@ -1,0 +1,2 @@
+_fin = box(0.12, 0.005, 0.038) | bevel("top_rim", 0.001)
+part = box(0.12, 0.10, 0.010) | bevel("bottom_rim", 0.002) | add(_fin | array(9, (0, 0.011, 0)), at=(0,-0.044,0.024)) | mat("anodized_dark", color=(0.18,0.20,0.23), metallic=0.85, roughness=0.30)

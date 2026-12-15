@@ -1,0 +1,1 @@
+part = gear(z=18, m=0.005, h=0.018, bore=0.012) | bevel("top_rim", 0.001) | mat("gunmetal", color=(0.32,0.35,0.39), metallic=0.88, roughness=0.28)

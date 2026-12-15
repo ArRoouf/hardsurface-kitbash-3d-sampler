@@ -1,0 +1,3 @@
+_leaf = box(0.055, 0.09, 0.008) | bevel("vertical", 0.005) | cut(cyl(0.005, 0.02, segs=16), at=[(0.012,0.028,0),(0.012,-0.028,0)])
+_barrel = cyl(0.011, 0.092, segs=24) | bevel("top_rim", 0.002) | bevel("bottom_rim", 0.002) | rot(90,0,0)
+part = _barrel | add(_leaf, at=(0.030,0,0)) | add(_leaf | mirror(x), at=(-0.030,0,0)) | mat("brushed_steel", color=(0.62,0.65,0.70), metallic=0.88, roughness=0.28)

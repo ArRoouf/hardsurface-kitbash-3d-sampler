@@ -1,0 +1,1 @@
+part = cyl(0.022, 0.014, segs=6) | bevel("top_rim", 0.002, segs=1) | add(cyl(0.011, 0.055, segs=24), at=(0,0,-0.034)) | add(thread(0.011, 0.013, 0.004, 7), at=(0,0,-0.058)) | mat("brushed_steel", color=(0.62,0.65,0.70), metallic=0.88, roughness=0.28)

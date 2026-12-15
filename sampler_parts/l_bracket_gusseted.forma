@@ -1,0 +1,4 @@
+_base = box(0.12, 0.08, 0.012) | bevel("vertical", 0.008, segs=2)
+_wall = box(0.012, 0.08, 0.11) | bevel("top_rim", 0.004)
+_gusset = box(0.055, 0.010, 0.055) | rot(0,45,0)
+part = _base | add(_wall, at=(-0.054,0,0.055)) | add(_gusset, at=(-0.030,0.028,0.028)) | add(_gusset, at=(-0.030,-0.028,0.028)) | cut(cyl(0.008, 0.025, segs=20), at=[(0.025,0.022,0),(0.025,-0.022,0)]) | cut(cyl(0.008, 0.025, segs=20) | rot(0,90,0), at=[(-0.054,0.022,0.075),(-0.054,-0.022,0.075)]) | mat("gunmetal", color=(0.32,0.35,0.39), metallic=0.85, roughness=0.32)
